@@ -1,0 +1,19 @@
+
+header {
+    background-color: #DEDE73;
+    padding: 0px;
+    margin: 0 0 0 0;
+}
+
+
+.odin-logo {
+    width: 50px;
+    height: auto;
+}
+
+.title {
+    display: inline-block;
+    padding: 0 px;
+    color: white;
+
+}
